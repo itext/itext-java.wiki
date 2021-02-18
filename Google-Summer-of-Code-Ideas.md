@@ -13,4 +13,4 @@ Some examples of features that could be included into a proposal (please note th
 
 The library has both Java and C# versions. The development is expected to be done in Java as we have an automated process to perform porting from Java to C#, which you will also have a chance to peek into.
 
-
+Feel free to reach out to us at gsoc@itextpdf.com to discuss potential ideas, your submissions or ask any GSOC-related questions!
